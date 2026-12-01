@@ -17,7 +17,6 @@ exclude = [
   "/dist-js",
   "/guest-js",
   "/node_modules",
-  "/test",
   "/package.json",
   "/pnpm-lock.yaml",
   "/pnpm-workspace.yaml",

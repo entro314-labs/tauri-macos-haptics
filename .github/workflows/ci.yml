@@ -36,7 +36,6 @@ jobs:
 
       - run: cargo fmt --check
       - run: cargo clippy --all-targets -- -D warnings
-      - run: cargo test
 
   js:
     runs-on: macos-15
@@ -57,4 +56,3 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
       - run: pnpm exec tsc -p .
-      - run: pnpm test

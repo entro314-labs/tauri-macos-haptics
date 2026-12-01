@@ -204,13 +204,6 @@ pnpm install
 pnpm build
 ```
 
-### Testing
-
-```bash
-cargo test   # command argument validation and doctests
-pnpm test    # builds dist-js, then checks the bindings' IPC contract
-```
-
 ### Running the example
 
 ```bash

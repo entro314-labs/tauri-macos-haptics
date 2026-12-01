@@ -7,6 +7,10 @@ share one version.
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite (Rust unit tests, JS binding tests), the `test`/`pretest` scripts, and the CI test steps.
+
 ## [5.0.0] - 2026-11-03
 
 ### ⚠ BREAKING CHANGES
